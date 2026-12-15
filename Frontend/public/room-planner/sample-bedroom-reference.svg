@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" role="img" aria-labelledby="title desc">
+  <title id="title">Sample warm contemporary bedroom</title>
+  <desc id="desc">Original illustrated bedroom reference with a beige bed, wooden nightstands, wardrobe, pendant lights, window, rug, and plant.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#f6f1e8"/>
+      <stop offset="1" stop-color="#e8dfd1"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#c59a6b"/>
+      <stop offset="1" stop-color="#966a43"/>
+    </linearGradient>
+    <linearGradient id="linen" x2="0" y2="1">
+      <stop stop-color="#eee4d4"/>
+      <stop offset="1" stop-color="#cdbb9e"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dy="13"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="960" height="680" fill="#ddd4c7"/>
+  <path d="M75 60h810v405H75z" fill="url(#wall)"/>
+  <path d="M75 465h810l75 155H0z" fill="url(#floor)"/>
+  <path d="M75 465h810" stroke="#bcae9c" stroke-width="8"/>
+  <g opacity=".28" stroke="#78583c" stroke-width="3">
+    <path d="M160 465 95 600"/><path d="M320 465 275 625"/><path d="M500 465 480 630"/>
+    <path d="M680 465 700 630"/><path d="M840 465 905 600"/>
+    <path d="M50 545h860"/><path d="M25 600h910"/>
+  </g>
+  <g>
+    <rect x="565" y="106" width="205" height="174" rx="8" fill="#80694a"/>
+    <rect x="579" y="120" width="177" height="146" fill="#b9d2d3"/>
+    <path d="M667 120v146M579 192h177" stroke="#f4eee4" stroke-width="10"/>
+    <path d="M586 128h78v57h-78zM672 128h76v57h-76z" fill="#dbe8df" opacity=".8"/>
+    <path d="M576 281h183" stroke="#80694a" stroke-width="14" stroke-linecap="round"/>
+  </g>
+  <g>
+    <rect x="95" y="190" width="180" height="274" rx="12" fill="#9b714d"/>
+    <rect x="108" y="205" width="75" height="244" rx="5" fill="#b78a5d"/>
+    <rect x="188" y="205" width="74" height="244" rx="5" fill="#b78a5d"/>
+    <path d="M183 210v236" stroke="#805a3b" stroke-width="5"/>
+    <circle cx="174" cy="330" r="5" fill="#e1c897"/><circle cx="198" cy="330" r="5" fill="#e1c897"/>
+  </g>
+  <g stroke="#6d5844" stroke-width="4">
+    <path d="M364 64v102M535 64v102"/>
+  </g>
+  <g>
+    <path d="M338 164h52l-8 48h-36z" fill="#d7bb88"/>
+    <path d="M510 164h52l-8 48h-36z" fill="#d7bb88"/>
+    <circle cx="364" cy="220" r="15" fill="#f3d9a0" opacity=".7"/>
+    <circle cx="536" cy="220" r="15" fill="#f3d9a0" opacity=".7"/>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="474" cy="530" rx="282" ry="76" fill="#d7c8ad"/>
+    <path d="M221 455q10-70 74-70h358q63 0 74 70v88H221z" fill="#8f6748"/>
+    <path d="M238 434q10-59 64-59h344q54 0 64 59v80H238z" fill="url(#linen)"/>
+    <path d="M251 464q106-46 215-16 118-31 231 17v79H251z" fill="#d8c6a8"/>
+    <path d="M267 466q106-41 199-11v53H267z" fill="#eee7da"/>
+    <path d="M480 455q104-37 198 9v44H480z" fill="#f1e9dc"/>
+    <path d="M250 503q120 22 230 0 126 23 217-2v38H250z" fill="#c6b28f"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="286" y="440" width="112" height="102" rx="9" fill="#966b47"/>
+    <rect x="550" y="440" width="112" height="102" rx="9" fill="#966b47"/>
+    <rect x="297" y="450" width="90" height="22" rx="5" fill="#b48659"/>
+    <rect x="561" y="450" width="90" height="22" rx="5" fill="#b48659"/>
+    <circle cx="342" cy="493" r="5" fill="#e0c58f"/><circle cx="606" cy="493" r="5" fill="#e0c58f"/>
+  </g>
+  <g>
+    <path d="M788 488h62l-8 105h-46z" fill="#9a7656"/>
+    <path d="M819 490c-57-52-47-114-7-139 29 34 31 79 7 139z" fill="#617a55"/>
+    <path d="M823 485c5-67 41-105 74-99 4 41-24 75-74 99z" fill="#738b60"/>
+    <path d="M817 476c-27-67-18-103 10-118 22 34 20 70-10 118z" fill="#536e4a"/>
+  </g>
+  <rect x="355" y="118" width="108" height="74" rx="5" fill="#9b714d"/>
+  <rect x="364" y="127" width="90" height="56" fill="#d8c3a2"/>
+  <path d="M380 169q25-35 47-3" fill="none" stroke="#ad8257" stroke-width="7" stroke-linecap="round"/>
+  <path d="M0 629h960v51H0z" fill="#44392f" opacity=".9"/>
+  <text x="34" y="662" fill="#f6f0e5" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">SAMPLE BEDROOM REFERENCE • ILLUSTRATION</text>
+</svg>
