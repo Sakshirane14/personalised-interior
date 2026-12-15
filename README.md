@@ -30,6 +30,12 @@ Transform your space with AI-generated interior designs that align with ancient 
 - Firebase Auth
 - Axios
 
+## Database and credentials
+
+The backend API source code, database connection code, and models are included in this repository. The local database file and its contents are not included, so a fresh clone will not have existing user, room, or design data. Configure `DATABASE_URL` and provision or initialize a database before running the backend.
+
+Local `.env` files and API/Firebase credentials are also excluded. Copy `Backend/env.example` to `Backend/.env` and add the credentials and database settings required for your environment. Do not commit database files or secrets.
+
 ## Quick Start
 
 ### Prerequisites
